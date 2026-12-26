@@ -100,10 +100,19 @@ come from": both apply. While it is closed for a server, its kept games stay whe
 
 ## Install
 
+You need Pterodactyl v2.
+
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/eggs/releases/latest). In the admin area open **Extensions**, press **Install**,
+choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
+
+**With one press.** Our free page [Byteprint](https://github.com/byteprinthq/byteprint#install) in the admin area lists all our extensions, installs and updates them, and goes back when
+you do not like a version. You bring it into the panel once.
+
+**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+
     byp install https://github.com/byteprinthq/eggs
 
-You need Pterodactyl v2 and [byp](https://github.com/byteprinthq/byteprint). Without byp: take the `.byp` file from the newest release, rename it to
-`.pteroext` and upload it under Admin, Extensions. The queue worker and the scheduler of the panel have to run, as the panel itself needs them.
+The queue worker and the scheduler of the panel have to run, as the panel itself needs them.
 
 **Nobody can switch until you offer games.** Open Admin, Switch Game, add some eggs and show them.
 
