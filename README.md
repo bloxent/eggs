@@ -2,7 +2,7 @@
 
 Use the same server for another game, and come back to the one before.
 
-Made by [Zrzur](https://zrzur.com), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+Made by [Zrzur](https://zrzur.com), part of [Bloxent](https://github.com/bloxent): extensions and a new look for Pterodactyl v2.
 
 ![The page Switch Game of a server with a card for each game](art/page.webp)
 
@@ -27,7 +27,7 @@ A page "Switch Game" on every server:
 - **A waiting time** between two changes, if you set one.
 - **A history** of what was changed, when and by whom. It is in the activity log of the server too.
 
-If the extension [Versions](https://github.com/byteprinthq/versions) is installed and somebody chooses another edition of the same game, the page points
+If the extension [Versions](https://github.com/bloxent/versions) is installed and somebody chooses another edition of the same game, the page points
 there: Versions changes only the software and keeps the worlds.
 
 ## Every feature in pictures
@@ -102,15 +102,15 @@ come from": both apply. While it is closed for a server, its kept games stay whe
 
 You need Pterodactyl v2.
 
-**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/eggs/releases/latest). In the admin area open **Extensions**, press **Install**,
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/bloxent/eggs/releases/latest). In the admin area open **Extensions**, press **Install**,
 choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
 
-**With one press.** Our free page [Byteprint](https://github.com/byteprinthq/byteprint#install) in the admin area lists all our extensions, installs and updates them, and goes back when
+**With one press.** Our page [Bloxent](https://github.com/bloxent/bloxent#install) in the admin area lists all our extensions, installs and updates them, and goes back when
 you do not like a version. You bring it into the panel once.
 
-**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+**With one line.** [blx](https://github.com/bloxent/bloxent) is our tool for the machine the panel runs on. It installs, updates and takes back:
 
-    byp install https://github.com/byteprinthq/eggs
+    blx install https://github.com/bloxent/eggs
 
 The queue worker and the scheduler of the panel have to run, as the panel itself needs them.
 
@@ -193,7 +193,7 @@ Nothing. The node fetches what the install script of an egg fetches, as with eve
 - While a game is installed, the panel closes the pages of a server. Switch Game shows its steps there.
 - An egg that forbids changing certain files (its file denylist) can keep them from being put away. Then the change ends and everything stays as it was.
 - A game never accepts a licence for anybody. If it has to be accepted first, the page says so and the console asks.
-- The panel's own activity page shows its sentences only in English. For any other language it needs the extension [Languages](https://github.com/byteprinthq/languages); the pages of this extension do not.
+- The panel's own activity page shows its sentences only in English. For any other language it needs the extension [Languages](https://github.com/bloxent/languages); the pages of this extension do not.
 
 ## Switch it off while games are being changed
 
@@ -203,13 +203,13 @@ in between.
 
 ## Remove it
 
-    byp remove eggs
+    blx remove eggs
 
 This is refused while a game is being changed, because only this extension knows how to bring its files back. If you switched the extension off in the middle of a change,
 switch it on, wait until it is done, and then remove it.
 
 Remove it while it is switched on. Then everything of it on the panel goes: tables, offers, history, settings and rights. If it was off, its
-clean-up cannot run: its three tables stay, and `byp` names them and says how to catch up. Servers go on with the game they have, and keep the ports they got for it.
+clean-up cannot run: its three tables stay, and `blx` names them and says how to catch up. Servers go on with the game they have, and keep the ports they got for it.
 
 **Kept games stay on the servers.** They belong to the people who use them. Admin, Switch Game, Kept games shows before you remove it which server on which node has which game,
 with folder and size. Afterwards the folder `.games` shows up in the file manager, and people can move the files back or delete them. If you install Switch Game again
@@ -217,13 +217,13 @@ later, it does not know these folders any more and leaves them alone.
 
 ## Build it yourself
 
-    byp dev
+    blx dev
 
 `tests/units.php`, `tests/ask.php` and `tests/live.php` (real changes, so only on a server for tests) run inside a panel; the first lines say how.
 
 ## Made by Zrzur
 
-This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+This is part of [Bloxent](https://github.com/bloxent), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
 Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
@@ -237,3 +237,5 @@ Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zr
 - Parts that came from others keep their own licence. They are named in the file.
 
 The source is open to read; it is not "open source" in the sense of the Open Source Initiative, because of the third point.
+
+The line "Bloxent by Zrzur" has to stay visible. Where it is removed or hidden, the extensions of Bloxent stop until it is back. The panel, its servers and its files are not touched, and nothing is sent to us. Other changes to the code are allowed as the license says.
