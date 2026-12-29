@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4
+
+- A change of game leaves the folder of the new extension for Hytale where it is
+
 ## 1.1.3
 
 - Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are
